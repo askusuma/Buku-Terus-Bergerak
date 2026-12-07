@@ -53,6 +53,13 @@ https://doi.org/10.1186/s12966-026-01915-y
 
 Menguji rencana jika-maka secara spesifik untuk konsumsi buah dan sayur pada orang dewasa. Berguna sebagai contoh aplikasi pada perilaku tertentu, tetapi hasilnya tidak otomatis berlaku untuk semua jenis tujuan.
 
+## 6. Motivasi intrinsik dan ekstrinsik
+
+**Ryan, R. M., & Deci, E. L. (2020).** *Intrinsic and extrinsic motivation from a self-determination theory perspective: Definitions, theory, practices, and future directions*. Contemporary Educational Psychology, 61, 101860.  
+https://doi.org/10.1016/j.cedpsych.2020.101860
+
+Tinjauan teori determinasi diri yang membedakan motivasi intrinsik dari berbagai bentuk motivasi ekstrinsik. Motivasi ekstrinsik tidak selalu berupa tekanan atau imbalan dari luar; seseorang dapat menginternalisasi nilai suatu kegiatan dan menjalankannya karena menganggap kegiatan itu penting. Artikel juga membahas kebutuhan psikologis akan otonomi, kompetensi, dan keterhubungan. Pada Bab 1, gunakan untuk menjelaskan kualitas alasan di balik tujuan, bukan untuk menyimpulkan bahwa motivasi intrinsik selalu lebih baik atau bahwa motivasi ekstrinsik harus dihindari.
+
 ---
 
 ## Aturan penggunaan sumber
