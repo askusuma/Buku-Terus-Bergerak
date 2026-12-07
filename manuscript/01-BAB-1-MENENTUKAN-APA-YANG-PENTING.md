@@ -1,206 +1,260 @@
 # Bab 1
 ## Menentukan Apa yang Penting
 
-### Pengantar Bab
+Ada masa ketika daftar keinginan terasa lebih panjang daripada waktu yang kita punya.
 
-Pernah merasa punya terlalu banyak hal yang ingin dicapai?
+Kita ingin mengembangkan karier, membangun usaha, memperbaiki kondisi keuangan, menjaga kesehatan, belajar hal baru, dan punya lebih banyak waktu bersama keluarga. Satu per satu terdengar masuk akal. Bahkan semuanya mungkin memang penting. Namun, ketika semua hal dimasukkan ke dalam daftar prioritas, kita justru kesulitan menentukan apa yang perlu dikerjakan lebih dahulu.
 
-Ingin mengembangkan karier, membangun usaha, memperbaiki kondisi keuangan, menjaga kesehatan, belajar hal baru, dan menghabiskan lebih banyak waktu bersama keluarga. Semuanya terasa penting. Akibatnya, kita sulit menentukan mana yang harus dikerjakan lebih dahulu.
+Situasi ini sering membuat kita merasa kurang disiplin. Padahal, masalahnya bisa lebih mendasar: kita belum membuat pilihan.
 
-Masalahnya bukan selalu kekurangan ide. Kadang justru terlalu banyak pilihan.
+Setiap tujuan meminta bagian dari sumber daya yang sama. Waktu, perhatian, tenaga, uang, dan dukungan orang lain tidak tersedia tanpa batas. Memilih satu fokus berarti menerima bahwa beberapa hal perlu menunggu. Itu bukan keputusan yang selalu nyaman, tetapi tetap perlu dibuat.
 
-Bab ini membantu kita memilah keinginan. Kita akan melihat apa yang benar-benar penting, apa yang masih bisa menunggu, dan apa yang sebenarnya hanya muncul karena melihat pencapaian orang lain.
+Bab ini mengajak kita melihat keinginan dengan lebih jernih. Kita akan memeriksa dari mana sebuah keinginan berasal, bidang kehidupan apa yang perlu mendapat perhatian, dan bagaimana menentukan prioritas sesuai keadaan. Pada akhirnya, kita tidak harus memiliki daftar impian yang sempurna. Kita perlu tahu hal mana yang layak mendapat ruang dalam hidup saat ini.
 
-Tidak semua keinginan harus menjadi target tahun ini. Kita perlu memilih sesuai keadaan dan kapasitas yang tersedia.
+## 1.1 Impian Memberi Arah, tetapi Kita Tetap Perlu Memilih
 
-## 1.1 Impian Memberi Arah, Tetapi Kita Tetap Perlu Memilih
+Impian membantu kita membayangkan keadaan yang ingin dicapai. Ada yang ingin memiliki usaha sendiri. Ada yang ingin punya pekerjaan yang lebih baik, membangun keluarga yang lebih sehat, memperdalam pengetahuan, atau memberi manfaat bagi lingkungan.
 
-Impian membantu kita membayangkan keadaan yang ingin dicapai. Ada yang ingin memiliki usaha sendiri. Ada yang ingin punya pekerjaan yang lebih baik. Ada yang ingin membangun keluarga yang lebih sehat, memperdalam pengetahuan, atau memberi manfaat bagi lingkungan.
-
-Setiap orang punya titik awal dan prioritas yang berbeda.
+Impian juga sering berubah seiring pengalaman. Sesuatu yang terasa penting ketika kita masih muda mungkin tidak lagi menjadi prioritas beberapa tahun kemudian. Tanggung jawab bertambah, kondisi berubah, dan kita memperoleh pemahaman baru tentang kehidupan.
 
 Karena itu, kita tidak perlu mengukur impian sendiri dengan ukuran orang lain. Rumah, jabatan, penghasilan, jumlah pengikut, atau pencapaian tertentu mungkin penting bagi seseorang. Belum tentu hal yang sama menjadi prioritas kita.
 
-Coba perhatikan satu pertanyaan: jika tidak ada orang yang melihat pencapaian kita, apakah tujuan itu masih ingin kita kejar?
+Coba bayangkan sebuah situasi sederhana: kamu melihat seseorang berhasil membangun bisnis. Perjalanannya terlihat menarik. Kamu mulai berpikir untuk melakukan hal yang sama. Namun, apakah kamu tertarik pada kegiatan membangun bisnis itu sendiri, atau lebih tertarik pada hasil yang terlihat dari luar?
 
-Pertanyaan ini membantu kita memeriksa sumber keinginan. Ada tujuan yang memang berasal dari nilai pribadi. Ada juga yang muncul karena tekanan sosial, tren, atau keinginan untuk terlihat berhasil.
+Pertanyaan tersebut penting karena kita mudah tertarik pada bagian akhir sebuah perjalanan. Kita melihat pencapaian, tetapi tidak selalu melihat proses, pengorbanan, risiko, dan kondisi yang memungkinkan seseorang sampai ke sana.
 
-Tidak ada salahnya terinspirasi dari orang lain. Namun, kita tetap perlu tahu mengapa sebuah tujuan layak mendapat waktu dan tenaga kita.
+Tidak ada salahnya terinspirasi dari orang lain. Inspirasi dapat membuka kemungkinan yang sebelumnya tidak terpikirkan. Namun, sebelum menjadikannya target, periksa kembali alasan di balik keinginan itu.
 
-### Latihan singkat
+Coba tanyakan kepada diri sendiri:
 
-Tuliskan lima hal yang ingin dicapai. Di samping setiap hal, jawab dua pertanyaan:
 - Mengapa hal ini penting bagi saya?
-- Apakah saya tetap menginginkannya jika tidak ada orang lain yang mengetahui pencapaian ini?
+- Bagian mana yang benar-benar saya inginkan: prosesnya, hasilnya, atau pengakuan dari orang lain?
+- Apakah saya masih ingin mengejarnya jika tidak ada orang yang melihat pencapaian tersebut?
 
-Jangan buru-buru menghapus jawaban yang terasa kurang kuat. Gunakan latihan ini untuk mengenali alasan, bukan menghakimi diri sendiri.
+Jawaban tidak harus selalu terdengar ideal. Kita boleh mengakui bahwa penghasilan, status, pengakuan, atau rasa aman ikut memengaruhi keputusan. Yang perlu kita pahami adalah seberapa besar pengaruhnya dan apakah alasan itu sejalan dengan kehidupan yang ingin kita bangun.
 
-## 1.2 Lihat Kehidupan Secara Utuh
+### Latihan: Memeriksa asal keinginan
 
-Kita sering menyusun tujuan berdasarkan hal yang paling terlihat. Penghasilan, jabatan, bisnis, atau aset mudah dijadikan ukuran. Padahal kehidupan juga dibentuk oleh hubungan, kesehatan, pembelajaran, kontribusi, dan keyakinan pribadi.
+Tuliskan lima hal yang ingin kamu capai. Di samping setiap hal, catat alasan yang paling jujur menurutmu. Tandai apakah keinginan itu terutama muncul dari nilai pribadi, kebutuhan nyata, pengaruh lingkungan, atau gabungan beberapa hal.
 
-| Bidang | Pertanyaan untuk direnungkan |
+Jangan buru-buru menghapus keinginan yang dipengaruhi lingkungan. Gunakan latihan ini untuk mengenali alasan, bukan menghakimi diri sendiri.
+
+## 1.2 Pahami Jenis Motivasi yang Menggerakkan Kita
+
+Kita sering membicarakan motivasi seolah-olah hanya ada dua keadaan: punya motivasi atau tidak punya motivasi. Dalam kehidupan sehari-hari, alasannya jauh lebih beragam.
+
+Seseorang mungkin bekerja karena menyukai bidangnya. Orang lain bekerja karena perlu memenuhi kebutuhan keluarga. Ada juga yang mengejar promosi karena ingin mendapat pengakuan, atau karena merasa tertinggal dibandingkan rekan-rekannya.
+
+Semua alasan itu dapat mendorong tindakan, tetapi pengalaman ketika menjalankannya bisa berbeda.
+
+Dalam psikologi, salah satu kerangka yang membahas hal ini adalah *Self-Determination Theory* atau teori determinasi diri. Ryan dan Deci (2020) menjelaskan perbedaan antara motivasi intrinsik dan ekstrinsik, sekaligus menunjukkan bahwa motivasi ekstrinsik tidak selalu berarti seseorang bertindak karena tekanan dari luar.
+
+**Motivasi intrinsik** muncul ketika kita melakukan sesuatu karena aktivitas itu sendiri menarik atau memberi kepuasan. Misalnya, seseorang belajar desain karena menikmati proses mencoba, membuat, dan memperbaiki karya.
+
+**Motivasi ekstrinsik** muncul ketika tindakan dilakukan untuk memperoleh hasil lain di luar aktivitas tersebut. Misalnya, seseorang belajar desain agar bisa mendapat pekerjaan yang lebih baik atau menambah penghasilan.
+
+Keduanya tidak perlu dipertentangkan. Kita tidak harus menyukai setiap bagian dari pekerjaan atau tujuan yang sedang dikejar. Ada kegiatan yang tetap perlu dilakukan karena memiliki nilai penting bagi kehidupan.
+
+Hal yang menarik dari teori determinasi diri adalah kualitas motivasi ekstrinsik dapat berbeda. Kita bisa melakukan sesuatu karena merasa dipaksa, takut dinilai, atau ingin mendapat hadiah. Namun, kita juga bisa melakukannya karena memahami manfaatnya dan secara sadar menganggapnya penting.
+
+Contohnya, seseorang mungkin tidak menikmati kegiatan mengatur keuangan. Ia tetap melakukannya karena ingin mengurangi kecemasan, melindungi kebutuhan keluarga, dan punya ruang untuk mengambil keputusan di masa depan. Kegiatan tersebut mungkin tidak menyenangkan, tetapi alasannya sudah terhubung dengan nilai yang ia anggap penting.
+
+Dengan kata lain, tujuan yang bermakna tidak harus selalu terasa menyenangkan setiap saat. Kita perlu memahami nilai yang membuatnya layak diperjuangkan.
+
+Ryan dan Deci juga membahas tiga kebutuhan psikologis yang mendukung motivasi berkualitas: otonomi, kompetensi, dan keterhubungan. Secara sederhana:
+
+- **Otonomi:** merasa memiliki pilihan dan alasan atas tindakan yang dilakukan.
+- **Kompetensi:** merasa mampu belajar, berkembang, dan menyelesaikan tantangan.
+- **Keterhubungan:** merasa terhubung dan mendapat dukungan dari orang lain.
+
+Ketiganya membantu kita memeriksa lingkungan tempat sebuah tujuan dijalankan. Apakah kita punya ruang untuk mengambil keputusan? Apakah tantangannya masih masuk akal untuk dipelajari? Apakah ada orang atau komunitas yang bisa memberi dukungan?
+
+Jika sebuah tujuan terus terasa berat, jangan langsung menyimpulkan bahwa kita tidak punya kemauan. Bisa jadi alasannya belum terasa bermakna, langkahnya terlalu sulit, atau kita sedang menjalankannya tanpa dukungan yang cukup.
+
+### Latihan: Menemukan alasan yang lebih kuat
+
+Pilih satu tujuan yang sedang kamu pikirkan. Lengkapi kalimat berikut:
+
+1. Saya ingin mencapai ini karena ...
+2. Hal ini penting bagi kehidupan saya karena ...
+3. Kemampuan atau dukungan yang saya perlukan adalah ...
+4. Bagian yang mungkin tidak saya sukai, tetapi tetap perlu saya jalani, adalah ...
+
+Jawaban ini akan membantu kita membedakan tujuan yang hanya terlihat menarik dari tujuan yang punya alasan cukup kuat untuk diperjuangkan.
+
+## 1.3 Lihat Kehidupan Secara Utuh
+
+Kita sering menyusun tujuan berdasarkan hal yang paling mudah terlihat. Penghasilan, jabatan, bisnis, atau aset mudah dijadikan ukuran. Padahal kehidupan juga dibentuk oleh hubungan, kesehatan, pembelajaran, kontribusi, dan keyakinan pribadi.
+
+Untuk membantu melihat gambaran yang lebih utuh, coba periksa beberapa bidang berikut.
+
+| Bidang kehidupan | Pertanyaan untuk direnungkan |
 |---|---|
-| Ekonomi | Seberapa sehat kondisi keuangan saya saat ini? |
-| Karier dan usaha | Kemampuan atau hasil kerja apa yang ingin saya kembangkan? |
+| Ekonomi | Seberapa sehat kondisi keuangan saya? Apa yang perlu diperbaiki lebih dahulu? |
+| Karier dan usaha | Kemampuan, pekerjaan, atau hasil apa yang ingin saya kembangkan? |
 | Keluarga | Hubungan dan kebiasaan apa yang ingin saya rawat? |
-| Sosial | Kontribusi apa yang realistis saya berikan? |
-| Fisik | Perubahan apa yang bisa mendukung kesehatan saya? |
+| Sosial | Kontribusi apa yang realistis saya berikan kepada orang lain atau lingkungan? |
+| Fisik | Perubahan apa yang dapat mendukung kesehatan dan energi saya? |
 | Mental dan pembelajaran | Pengetahuan atau kemampuan apa yang perlu saya kembangkan? |
 | Religi dan spiritual | Bagaimana saya ingin menjalankan nilai dan keyakinan dalam keseharian? |
 
 Daftar ini bukan standar hidup yang harus dipenuhi sekaligus. Fungsinya untuk membantu kita melihat area yang mungkin selama ini terabaikan.
 
-Contohnya, seseorang bisa saja sedang fokus mengembangkan usaha. Itu wajar. Namun, jika pekerjaan mulai menghabiskan seluruh waktu dan hubungan keluarga ikut terdampak, mungkin ada hal yang perlu dievaluasi.
+Misalnya, seseorang sedang fokus mengembangkan usaha. Fokus tersebut bisa jadi tepat karena kondisi ekonomi keluarga memang membutuhkan perhatian. Namun, jika pekerjaan mulai menghabiskan seluruh waktu dan hubungan keluarga ikut terdampak, ada konsekuensi yang perlu dilihat.
 
-Tujuan yang baik perlu dilihat bersama konsekuensinya. Kita perlu bertanya bukan hanya apa yang akan diperoleh, tetapi juga apa yang mungkin dikorbankan.
+Contoh lain, seseorang ingin mengambil pendidikan lanjutan untuk mengembangkan karier. Tujuan itu mungkin baik, tetapi perlu dipertimbangkan bersama biaya, waktu, tanggung jawab keluarga, dan manfaat yang realistis.
 
-## 1.3 Pilih Prioritas, Jangan Mengumpulkan Target
+Kita tidak selalu bisa memberi perhatian yang sama besar kepada semua bidang. Ada masa ketika pekerjaan perlu mendapat porsi lebih besar. Pada masa lain, kesehatan atau keluarga membutuhkan perhatian utama. Yang penting adalah kita sadar terhadap pilihan dan konsekuensinya.
 
-Setelah menulis keinginan, langkah berikutnya adalah memilih.
+Coba beri penilaian sederhana untuk setiap bidang: apakah kondisinya sedang baik, perlu perhatian, atau membutuhkan tindakan segera? Penilaian ini tidak perlu dibuat menjadi skor rumit. Tujuannya hanya membantu kita melihat gambaran, bukan memberi nilai pada kualitas hidup.
+
+## 1.4 Pilih Prioritas, Jangan Mengumpulkan Target
+
+Setelah melihat berbagai keinginan dan bidang kehidupan, kita sampai pada bagian yang sering paling sulit: memilih.
+
+Ada tiga pertimbangan yang dapat membantu.
+
+**Pertama, dampak.** Jika keadaan di bidang ini membaik, seberapa besar pengaruhnya terhadap kehidupan kita atau orang yang menjadi tanggung jawab kita?
+
+**Kedua, urgensi.** Apakah ada risiko atau konsekuensi nyata jika hal ini terus ditunda? Kebutuhan yang mendesak perlu dibedakan dari sesuatu yang hanya terasa mendesak karena sedang ramai dibicarakan.
+
+**Ketiga, kapasitas.** Apakah kita memiliki waktu, tenaga, uang, kemampuan, akses, dan dukungan yang diperlukan? Jika belum, apa yang perlu disiapkan sebelum memulainya?
+
+Gunakan tiga kategori berikut untuk menyusun pilihan.
 
 | Kategori | Arti |
 |---|---|
-| Fokus sekarang | Tujuan yang paling perlu mendapat waktu dan tindakan |
-| Berikutnya | Tujuan penting yang belum menjadi fokus utama |
+| Fokus sekarang | Hal yang paling perlu mendapat perhatian dan tindakan pada periode ini |
+| Berikutnya | Hal yang penting, tetapi belum menjadi fokus utama |
 | Belum perlu | Keinginan yang boleh disimpan tanpa harus dikerjakan sekarang |
 
-Pilih satu sampai tiga fokus untuk satu periode, misalnya tiga bulan. Jumlah ini bukan aturan ilmiah yang berlaku untuk semua orang. Ini alat bantu agar perhatian tidak tersebar terlalu jauh.
+Pilih satu sampai tiga fokus untuk satu periode, misalnya tiga bulan. Jumlah ini bukan aturan ilmiah yang berlaku untuk semua orang. Ini alat bantu agar perhatian tidak tersebar terlalu jauh. Jika kondisi hidup sedang penuh tuntutan, satu fokus utama mungkin sudah cukup.
 
-Saat menentukan prioritas, periksa empat hal:
-1. Dampaknya bagi kehidupan.
-2. Seberapa mendesak untuk ditangani.
-3. Sumber daya yang tersedia.
-4. Konsekuensi jika tujuan tersebut ditunda.
+Misalnya, seseorang memiliki empat keinginan: melunasi utang, mengikuti pelatihan, membeli kendaraan, dan memulai usaha sampingan. Setelah melihat kondisi keuangan, ia menyadari bahwa pembayaran utang dan kestabilan arus kas perlu mendapat perhatian lebih dahulu. Pelatihan mungkin tetap relevan, tetapi perlu dipilih yang biayanya terjangkau. Pembelian kendaraan dan usaha sampingan dapat ditinjau kembali setelah kondisi lebih stabil.
 
-Misalnya, melunasi utang berbunga tinggi mungkin lebih mendesak daripada membeli kendaraan baru. Mengikuti pelatihan tertentu mungkin lebih relevan daripada mengambil banyak kursus sekaligus. Keputusan akhirnya bergantung pada situasi masing-masing.
+Pilihan tersebut tidak berlaku untuk semua orang. Jika kendaraan dibutuhkan untuk bekerja, misalnya, pertimbangannya bisa berbeda. Prioritas harus mengikuti konteks, bukan meniru daftar orang lain.
 
-Prioritas juga bisa berubah. Jika kondisi keluarga, pekerjaan, atau kesehatan berubah, daftar kita boleh disusun ulang.
+Memilih juga berarti menerima konsekuensi. Ketika kita memutuskan fokus pada satu hal, beberapa kesempatan mungkin harus dilewatkan untuk sementara. Itu bagian dari keputusan, bukan bukti bahwa kita gagal mengejar semuanya.
 
-## 1.4 Ubah Keinginan Menjadi Tujuan
+Prioritas pun tidak harus permanen. Jika kondisi keluarga, pekerjaan, kesehatan, atau keuangan berubah, daftar kita boleh disusun ulang. Meninjau ulang prioritas adalah bentuk tanggung jawab terhadap keadaan yang nyata.
 
-"Saya ingin lebih sehat" adalah keinginan yang baik. Namun, kita belum tahu tindakan apa yang harus dilakukan.
+### Latihan: Tiga kelompok prioritas
 
-Coba buat lebih jelas:
+Ambil seluruh keinginan yang sudah kamu tulis. Tempatkan setiap keinginan ke salah satu kategori: fokus sekarang, berikutnya, atau belum perlu.
 
-> Saya akan berjalan kaki selama 20 menit setiap Senin, Rabu, dan Jumat selama empat minggu. Setelah itu, saya akan mengevaluasi apakah jadwal dan intensitasnya sesuai.
+Setelah itu, pilih maksimal tiga fokus untuk periode yang kamu tentukan. Untuk setiap fokus, tuliskan alasan memilihnya dan hal yang perlu ditunda.
 
-Tujuan yang jelas membantu kita mengetahui apa yang perlu dilakukan dan bagaimana memeriksa kemajuan.
+Jika sulit memilih, tanyakan: "Apa konsekuensi paling nyata jika saya tidak mengerjakan hal ini dalam periode sekarang?"
 
-SMART dapat dipakai sebagai alat bantu:
-- **Specific:** apa yang ingin dicapai?
-- **Measurable:** bagaimana kemajuannya diukur?
-- **Achievable:** apakah sesuai kondisi dan sumber daya?
-- **Relevant:** apakah tujuan ini memang penting?
-- **Time-bound:** kapan akan ditinjau atau diselesaikan?
+## 1.5 Perhitungkan Kondisi Nyata dan Harga dari Sebuah Pilihan
 
-SMART bukan jaminan keberhasilan. Tujuan yang terlihat rapi tetap bisa gagal jika tidak sesuai keadaan, tidak punya dukungan, atau tidak diterjemahkan menjadi tindakan.
+Tujuan yang baik perlu mempertimbangkan keadaan tempat kita memulainya. Kita tidak semua memiliki waktu luang, kondisi kesehatan, penghasilan, akses, jaringan, dan dukungan yang sama.
 
-## 1.5 Buat Tujuan yang Memperhitungkan Kondisi Nyata
+Karena itu, hindari membandingkan rencana kita dengan orang lain tanpa memahami perbedaan situasinya. Seseorang yang dapat belajar dua jam setiap malam mungkin memiliki jadwal dan dukungan yang berbeda dari orang yang harus membagi waktu antara pekerjaan, perjalanan, dan tanggung jawab keluarga.
 
-Contoh di bawah ini hanya titik awal. Angka, jadwal, dan target harus disesuaikan dengan kemampuan serta keadaan masing-masing.
+Periksa sumber daya yang tersedia sebelum memutuskan seberapa besar target yang akan diambil.
 
-| Bidang | Tujuan yang lebih jelas | Contoh tindakan |
-|---|---|---|
-| Ekonomi | Menyusun dana darurat sesuai kebutuhan rumah tangga | Catat pengeluaran, hitung kebutuhan, tentukan setoran realistis |
-| Karier | Mengembangkan satu kemampuan yang relevan dalam enam bulan | Pilih materi, praktikkan, minta umpan balik, buat portofolio |
-| Keluarga | Menetapkan waktu bersama yang terlindungi setiap minggu | Sepakati jadwal dan kegiatan bersama |
-| Sosial | Berkontribusi pada satu kegiatan yang sesuai kapasitas | Cari komunitas, pilih peran, tentukan waktu |
-| Fisik | Menambah aktivitas fisik secara bertahap | Pilih aktivitas yang sesuai kondisi dan jadwal |
-| Mental dan pembelajaran | Menyelesaikan satu program belajar yang relevan | Buat jadwal, praktik, evaluasi hasil |
-| Religi dan spiritual | Menjalankan rutinitas ibadah dan refleksi secara lebih teratur | Tentukan waktu dan praktik yang sesuai keyakinan |
+| Sumber daya | Pertanyaan pemeriksaan |
+|---|---|
+| Waktu | Berapa waktu yang benar-benar tersedia setelah tanggung jawab utama? |
+| Energi dan kesehatan | Apakah kondisi fisik dan mental memungkinkan rencana ini dijalankan? |
+| Keuangan | Berapa biaya yang dibutuhkan dan apa dampaknya terhadap kebutuhan lain? |
+| Kemampuan | Keterampilan apa yang sudah dimiliki dan apa yang masih perlu dipelajari? |
+| Akses dan lingkungan | Apakah fasilitas, informasi, atau kesempatan yang diperlukan tersedia? |
+| Dukungan | Siapa yang dapat membantu, memberi masukan, atau berbagi tanggung jawab? |
 
-Untuk target kesehatan, keuangan, dan kondisi psikologis yang membutuhkan pertimbangan khusus, pembaca perlu menyesuaikannya dengan situasi pribadi dan mencari bantuan profesional yang sesuai bila diperlukan.
+Perhatikan juga *opportunity cost*, yaitu kesempatan atau sumber daya yang kita lepaskan ketika memilih sesuatu. Jika kita menggunakan malam hari untuk mengikuti kelas, mungkin waktu istirahat atau waktu bersama keluarga menjadi lebih sedikit. Jika kita memakai tabungan untuk memulai usaha, dana tersebut tidak lagi tersedia untuk kebutuhan lain.
 
-## 1.6 Hubungkan Tujuan dengan Rencana "Jika-Maka"
-
-Banyak rencana berhenti karena kita hanya menentukan apa yang ingin dicapai, tanpa menetapkan kapan dan dalam situasi apa tindakan dilakukan.
-
-Gunakan pola berikut:
-
-> Jika [situasi atau pemicu terjadi], maka saya akan [tindakan yang jelas].
-
-Contoh:
-- Jika selesai sarapan, saya akan membaca materi kursus selama 15 menit.
-- Jika menerima penghasilan bulanan, saya akan memindahkan dana tabungan sesuai anggaran.
-- Jika pekerjaan utama selesai pada hari Jumat, saya akan meninjau progres proyek selama 20 menit.
-
-Pilih pemicu yang mudah dikenali. Tindakannya juga harus cukup jelas untuk langsung dilakukan.
-
-Rencana "jika-maka" tidak menghilangkan semua hambatan. Namun, rencana ini mengurangi kebutuhan untuk memutuskan ulang dari awal setiap kali situasi muncul.
-
-## 1.7 Jangan Hanya Membayangkan Hasil, Siapkan Respons terhadap Hambatan
-
-Membayangkan hasil yang diinginkan dapat membantu kita menjaga arah. Namun, terlalu fokus pada hasil akhir bisa membuat proses sehari-hari tidak terlihat.
-
-Lengkapi tujuan dengan tiga pertanyaan:
-1. Hambatan apa yang paling mungkin muncul?
-2. Apa tanda awal bahwa hambatan itu mulai terjadi?
-3. Apa respons yang akan saya lakukan?
+Bukan berarti kita harus menghindari semua pengorbanan. Banyak keputusan penting memang membutuhkan pertukaran. Namun, kita perlu tahu apa yang sedang dipertukarkan dan apakah kita bersedia menerima konsekuensinya.
 
 **Contoh hipotetis**
 
-Tujuan: belajar keterampilan baru tiga kali seminggu.
+Seseorang ingin mengambil pekerjaan sampingan untuk menambah penghasilan. Setelah diperiksa, pekerjaan itu membutuhkan waktu pada malam hari dan akhir pekan. Ia lalu mempertimbangkan tiga hal: tambahan pendapatan yang mungkin diperoleh, waktu istirahat yang berkurang, dan tanggung jawab keluarga yang tetap harus dijalankan.
 
-Hambatan: pekerjaan mendadak membuat jadwal belajar terlewat.
+Ia mungkin tetap memilih pekerjaan tersebut. Namun, ia bisa menetapkan batas waktu percobaan dan membicarakan pembagian tanggung jawab dengan keluarga. Jika dampaknya terlalu besar, rencana dapat diubah.
 
-Respons: jika jadwal malam batal, saya akan mengganti dengan sesi 15 menit pada Sabtu pagi.
+Contoh ini menunjukkan bahwa keputusan yang masuk akal tidak selalu berarti mengambil target terbesar. Kadang pilihan yang lebih kecil justru lebih sesuai dengan kapasitas dan tanggung jawab saat ini.
 
-Ini bukan berarti semua hambatan bisa diprediksi. Kita hanya sedang menyiapkan respons untuk situasi yang cukup mungkin terjadi.
+Ada pula hambatan yang tidak dapat diselesaikan hanya dengan mengatur waktu atau memperkuat kemauan. Kondisi kesehatan, keterbatasan ekonomi, tanggung jawab merawat anggota keluarga, akses pendidikan, dan lingkungan kerja dapat membatasi pilihan seseorang. Dalam situasi seperti itu, mencari bantuan, mengubah target, atau menunggu kondisi lebih memungkinkan bisa menjadi keputusan yang tepat.
+
+## 1.6 Jangan Menganggap Semua Keinginan Harus Dikejar Sekarang
+
+Salah satu sumber kelelahan adalah perasaan bahwa semua hal harus segera dimulai. Kita melihat banyak peluang, membaca kisah keberhasilan, mengikuti perkembangan teknologi, dan mendengar berbagai saran. Setiap hari muncul alasan baru untuk menambah target.
+
+Namun, perhatian yang terus berpindah membuat kita sulit memberi waktu pada sesuatu untuk berkembang.
+
+Menyimpan sebuah keinginan untuk nanti bukan berarti menyerah. Kita bisa mencatatnya, mengumpulkan informasi yang diperlukan, atau menentukan kondisi yang perlu terpenuhi sebelum kembali mempertimbangkannya.
+
+Misalnya, kamu ingin memulai bisnis. Saat ini tanggung jawab pekerjaan dan keluarga sedang padat. Kamu dapat menunda peluncuran usaha sambil mempelajari pasar, menghitung kebutuhan modal, atau berbicara dengan calon pelanggan. Dengan begitu, keinginan tersebut tetap diperhatikan tanpa memaksakan pelaksanaan pada waktu yang belum tepat.
+
+Sebaliknya, jangan menggunakan persiapan sebagai alasan untuk menunda tanpa batas. Bedakan antara hal yang memang perlu disiapkan dan hal yang sebenarnya sudah bisa diputuskan. Bab-bab berikutnya akan membantu kita mengubah prioritas menjadi tujuan yang lebih jelas, lalu menentukan tindakan yang sesuai dengan tingkat risiko dan kesiapan.
+
+Untuk saat ini, tugas kita cukup satu: memilih hal yang memang layak mendapat perhatian.
 
 ---
 
 ## Alat Praktis Bab 1
 
-### Lembar Prioritas
+Gunakan lembar berikut untuk merangkum hasil refleksi. Tidak perlu mengisi semuanya dalam satu waktu. Jawab dengan jujur dan sesuaikan dengan kondisi saat ini.
+
+### 1. Lembar Pemetaan Kehidupan
+
+| Bidang | Kondisi saat ini | Perhatian yang dibutuhkan |
+|---|---|---|
+| Ekonomi | | |
+| Karier dan usaha | | |
+| Keluarga | | |
+| Sosial | | |
+| Fisik | | |
+| Mental dan pembelajaran | | |
+| Religi dan spiritual | | |
+
+### 2. Lembar Pemeriksaan Keinginan
 
 | Pertanyaan | Jawaban |
 |---|---|
-| Apa tiga hal yang paling ingin saya capai? | |
-| Mengapa masing-masing penting? | |
-| Mana yang paling perlu dikerjakan sekarang? | |
-| Apa yang perlu ditunda agar fokus tidak terbagi? | |
-| Sumber daya apa yang sudah saya miliki? | |
-| Bantuan apa yang saya perlukan? | |
+| Apa yang ingin saya capai? | |
+| Mengapa hal ini penting bagi saya? | |
+| Apakah keinginan ini berasal dari nilai pribadi, kebutuhan, atau tekanan lingkungan? | |
+| Apa manfaat yang saya harapkan? | |
+| Apa konsekuensi atau pengorbanan yang mungkin muncul? | |
+| Sumber daya atau dukungan apa yang saya perlukan? | |
 
-### Lembar Tujuan dan Tindakan
+### 3. Lembar Prioritas
 
-| Elemen | Isian |
-|---|---|
-| Tujuan | |
-| Alasan tujuan ini penting | |
-| Ukuran kemajuan | |
-| Batas waktu evaluasi | |
-| Tindakan pertama | |
-| Pemicu "jika-maka" | |
-| Hambatan yang mungkin muncul | |
-| Respons jika hambatan muncul | |
+| Fokus sekarang | Berikutnya | Belum perlu |
+|---|---|---|
+| | | |
+| | | |
+| | | |
 
-### Komitmen 24 Jam
+Pilih maksimal tiga fokus untuk periode yang kamu tentukan. Tuliskan juga alasan mengapa fokus tersebut dipilih dan apa yang perlu menunggu.
 
-Pilih satu tindakan yang bisa dilakukan dalam 24 jam ke depan.
+### 4. Komitmen Refleksi
 
-**Tujuan yang sedang saya kerjakan:** ...
+Lengkapi kalimat berikut:
 
-**Tindakan yang akan saya lakukan:** ...
+- Hal yang paling penting bagi saya saat ini adalah ...
+- Saya memilihnya karena ...
+- Hal yang perlu saya tunda untuk menjaga fokus adalah ...
+- Dukungan atau sumber daya yang perlu saya siapkan adalah ...
+- Saya akan meninjau kembali prioritas ini pada ...
 
-**Kapan dan di mana:** ...
+## Penutup Bab: Satu Pilihan yang Layak Diberi Ruang
 
-**Jika ada hambatan, saya akan:** ...
+Kita tidak bisa memberi perhatian penuh kepada semua hal dalam waktu yang sama. Akan selalu ada pilihan, batas, dan konsekuensi. Karena itu, kemampuan menentukan apa yang penting menjadi langkah awal sebelum menyusun rencana.
 
-**Bukti bahwa tindakan sudah dilakukan:** ...
+Coba lihat kembali daftar yang sudah kamu buat. Apakah ada satu hal yang selama ini terus kamu sebut penting, tetapi belum pernah benar-benar mendapat tempat dalam kehidupan sehari-hari?
 
-Jangan memilih tindakan yang terdengar hebat. Pilih tindakan yang benar-benar bisa dikerjakan.
+Jika sudah menemukannya, jangan buru-buru membuat target besar. Bawa satu pilihan itu ke bab berikutnya. Kita akan mengubahnya menjadi tujuan yang lebih jelas, sehingga kita tahu apa yang ingin dicapai dan bagaimana mengenali kemajuannya.
 
 ---
 
-## Catatan pengembangan Bab 1
+## Catatan editorial internal
 
-Bab ini masih perlu dilengkapi dengan pembahasan lebih dalam tentang:
-- sumber motivasi dan hubungan tujuan dengan nilai pribadi;
-- perbedaan motivasi intrinsik dan ekstrinsik, dengan rujukan yang memadai;
-- pengalaman nyata penulis jika tersedia;
-- transisi menuju Bab 2 agar tidak mengulang materi SMART dan rencana tindakan.
+- Bab ini berfokus pada nilai, sumber motivasi, pemetaan bidang kehidupan, prioritas, dan trade-off.
+- Pembahasan SMART, ukuran kemajuan, serta rencana "jika-maka" diperdalam pada Bab 2 agar tidak terjadi pengulangan.
+- Contoh tentang pekerjaan sampingan diberi label hipotetis. Tidak ada pengalaman pribadi penulis yang direkayasa.
+- Klaim tentang motivasi intrinsik dan ekstrinsik merujuk pada Ryan & Deci (2020). Perlu pemeriksaan akhir terhadap kutipan dan format bibliografi sebelum penerbitan.
 
-**Status:** DRAFT  
-**Catatan cerita:** tokoh dan dialog fiktif dari draf lama tidak dipakai sebagai kisah nyata. Pengalaman penulis harus disediakan langsung oleh penulis.
+**Status:** DRAFT LENGKAP UNTUK REVIEW PENULIS
